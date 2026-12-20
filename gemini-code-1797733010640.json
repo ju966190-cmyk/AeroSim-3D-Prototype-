@@ -1,0 +1,43 @@
+{
+  "id": "aerosim_flora_expansion_01",
+  "name": "AeroSim Flora Expansion (10 Pohon & 20 Tanaman)",
+  "version": "1.0.0",
+  "plants": [
+    { "name": "Baobab Raksasa", "minH": 16, "maxH": 30, "trunkColor": 7165510, "crownColor": 5078031, "shape": "broad", "canopyW": 0.85 },
+    { "name": "Ginkgo Emas", "minH": 14, "maxH": 28, "trunkColor": 6048317, "crownColor": 15381256, "shape": "broad", "canopyW": 0.46 },
+    { "name": "Maple Merah", "minH": 10, "maxH": 22, "trunkColor": 5388844, "crownColor": 14427686, "shape": "broad", "canopyW": 0.56 },
+    { "name": "Willow Merunduk", "minH": 9, "maxH": 18, "trunkColor": 6377021, "crownColor": 6660877, "shape": "layered", "canopyW": 0.76 },
+    { "name": "Eukaliptus Pelangi", "minH": 22, "maxH": 48, "trunkColor": 8154980, "crownColor": 3046706, "shape": "conifer", "canopyW": 0.32 },
+    { "name": "Kastanye Kuda", "minH": 15, "maxH": 32, "trunkColor": 5125673, "crownColor": 2059054, "shape": "broad", "canopyW": 0.58 },
+    { "name": "Aren Hutan", "minH": 10, "maxH": 20, "trunkColor": 4337702, "crownColor": 1467700, "shape": "palm", "canopyW": 0.52 },
+    { "name": "Jacaranda Ungu", "minH": 10, "maxH": 19, "trunkColor": 6178618, "crownColor": 9647082, "shape": "broad", "canopyW": 0.64 },
+    { "name": "Cypres Mediterania", "minH": 12, "maxH": 26, "trunkColor": 5061167, "crownColor": 1332013, "shape": "conifer", "canopyW": 0.16 },
+    { "name": "Karet Alam", "minH": 16, "maxH": 30, "trunkColor": 7562071, "crownColor": 3112242, "shape": "layered", "canopyW": 0.44 },
+
+    { "name": "Lidah Mertua", "minH": 0.5, "maxH": 0.8, "trunkColor": 1409085, "crownColor": 1409085, "shape": "conifer", "canopyW": 0.40 },
+    { "name": "Keladi Tikus", "minH": 0.25, "maxH": 0.45, "trunkColor": 2278750, "crownColor": 2278750, "shape": "broad", "canopyW": 0.50 },
+    { "name": "Aglonema Merah", "minH": 0.3, "maxH": 0.55, "trunkColor": 14753096, "crownColor": 14753096, "shape": "broad", "canopyW": 0.52 },
+    { "name": "Begonia Rex", "minH": 0.25, "maxH": 0.4, "trunkColor": 12456508, "crownColor": 12456508, "shape": "broad", "canopyW": 0.48 },
+    { "name": "Krokot Mawar", "minH": 0.12, "maxH": 0.24, "trunkColor": 16007006, "crownColor": 16007006, "shape": "broad", "canopyW": 0.60 },
+    { "name": "Tapak Dara", "minH": 0.3, "maxH": 0.5, "trunkColor": 15485081, "crownColor": 15485081, "shape": "broad", "canopyW": 0.55 },
+    { "name": "Sereh Wangi", "minH": 0.6, "maxH": 1.1, "trunkColor": 8703000, "crownColor": 8703000, "shape": "conifer", "canopyW": 0.70 },
+    { "name": "Jahe Hutan", "minH": 0.55, "maxH": 0.95, "trunkColor": 5078031, "crownColor": 5078031, "shape": "layered", "canopyW": 0.62 },
+    { "name": "Kunyit Liar", "minH": 0.5, "maxH": 0.85, "trunkColor": 6660877, "crownColor": 6660877, "shape": "layered", "canopyW": 0.58 },
+    { "name": "Kemangi", "minH": 0.35, "maxH": 0.55, "trunkColor": 1483594, "crownColor": 1483594, "shape": "broad", "canopyW": 0.48 },
+    { "name": "Mint Liar", "minH": 0.2, "maxH": 0.4, "trunkColor": 3462041, "crownColor": 3462041, "shape": "broad", "canopyW": 0.52 },
+    { "name": "Sirih Hutan", "minH": 0.3, "maxH": 0.5, "trunkColor": 1467700, "crownColor": 1467700, "shape": "layered", "canopyW": 0.65 },
+    { "name": "Kucai Mini", "minH": 0.2, "maxH": 0.36, "trunkColor": 4906624, "crownColor": 4906624, "shape": "conifer", "canopyW": 0.42 },
+    { "name": "Sukulen Echeveria", "minH": 0.12, "maxH": 0.24, "trunkColor": 3003583, "crownColor": 3003583, "shape": "broad", "canopyW": 0.32 },
+    { "name": "Kumis Kucing", "minH": 0.45, "maxH": 0.75, "trunkColor": 11032055, "crownColor": 11032055, "shape": "broad", "canopyW": 0.55 },
+    { "name": "Sambiloto", "minH": 0.35, "maxH": 0.6, "trunkColor": 1409085, "crownColor": 1409085, "shape": "broad", "canopyW": 0.45 },
+    { "name": "Pegagan", "minH": 0.1, "maxH": 0.2, "trunkColor": 2278750, "crownColor": 2278750, "shape": "broad", "canopyW": 0.55 },
+    { "name": "Azalea Kerdil", "minH": 0.4, "maxH": 0.7, "trunkColor": 14362487, "crownColor": 14362487, "shape": "broad", "canopyW": 0.65 },
+    { "name": "Aster Ungu", "minH": 0.28, "maxH": 0.48, "trunkColor": 9133302, "crownColor": 9133302, "shape": "broad", "canopyW": 0.58 },
+    { "name": "Verbena Biru", "minH": 0.22, "maxH": 0.42, "trunkColor": 3900150, "crownColor": 3900150, "shape": "broad", "canopyW": 0.62 }
+  ],
+  "physics": {
+    "gravity": 9.81,
+    "windScale": 1,
+    "airDensityScale": 1
+  }
+}
